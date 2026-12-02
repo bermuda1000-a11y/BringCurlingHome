@@ -13,7 +13,7 @@ if (menuToggle && mainNav) {
 /* Bring Curling Home — Pledge Tank */
 (() => {
     // UPDATE THIS FIGURE as new pledges are received.
-    const currentPledges = 53600;
+    const currentPledges = 54100;
     const pledgeTarget = 150000;
 
     const water = document.getElementById("pledge-water");
